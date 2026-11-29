@@ -16,6 +16,20 @@ export interface Event {
 
 export const events: Event[] = [
   {
+    id: 5,
+    title: "CloudPrep 101: AWS Certification Readiness",
+    date: "November 28, 2026",
+    time: "9:30 AM onwards",
+    location: "A11 201, University of Kelaniya",
+    description:
+      "A certification preparation session designed to help students prepare for the AWS Certified Cloud Practitioner (CLF-C02) exam. Featuring guest speakers Mr. Thilina Viraj (Senior Lead - Cloud Services at Sysco LABS) and Mr. Ashan Dimantha (Software Engineer at Fortude), covering core AWS cloud concepts, exam preparation strategies, and a giveaway of 15 AWS Certification Vouchers.",
+    image: "/cloudprep-event.jpg",
+    category: "Technical Session",
+    status: "ended",
+    registrationLink: "#",
+    registrationLinkText: "Event Ended",
+  },
+  {
     id: 4,
     title: "Containers 101: From Code to Containers with Docker",
     date: "October 25, 2026",
