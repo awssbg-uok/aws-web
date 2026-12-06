@@ -15,6 +15,6 @@ export default function robots(): MetadataRoute.Robots {
         "/reset-password",
       ],
     },
-    sitemap: "https://aws-uok.com/sitemap.xml",
+    sitemap: "https://www.aws-uok.com/sitemap.xml",
   };
 }
