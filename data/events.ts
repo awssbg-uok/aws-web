@@ -16,6 +16,20 @@ export interface Event {
 
 export const events: Event[] = [
   {
+    id: 7,
+    title: "AI Prep 101: Exploring the World of Artificial Intelligence",
+    date: "December 12, 2026",
+    time: "9:30 AM onwards",
+    location: "A11 201, Faculty of Science, University of Kelaniya",
+    description:
+      "An introductory session designed to help students understand AI fundamentals, explore Generative AI and modern AI technologies, and navigate the evolving AI landscape. Featuring guest speakers Mr. Tharuka Vishwajith (Senior Lead AI Engineer at Virtusa) and Mr. Amod Sahabandu (Head of Engineering at RealAIzation), covering real-world applications, AI tools and trends, and an interactive Q&A. Open for University of Kelaniya students.",
+    image: "/ai-prep-101-event.jpg",
+    category: "Technical Session",
+    status: "open",
+    registrationLink: "https://www.meetup.com/aws-sbg-at-university-of-kelaniya/events/317659986/",
+    registrationLinkText: "RSVP on Meetup",
+  },
+  {
     id: 6,
     title: "Containers 102: From Docker Image to Running Task",
     date: "December 3, 2026",
