@@ -8,7 +8,7 @@ import { fontEmber, fontEmberMono } from "./fonts";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.aws-uok.com"),
+  metadataBase: new URL("https://aws-uok.com"),
   title: {
     default: "AWS Student Builder Group - University of Kelaniya",
     template: "%s | AWS Student Builder Group UOK",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "AWS Student Builder Group - University of Kelaniya",
     description:
       "Official community website of the AWS Student Builder Group at the University of Kelaniya. Join student cloud builders, workshops, and hackathons.",
-    url: "https://www.aws-uok.com",
+    url: "https://aws-uok.com",
     siteName: "AWS Student Builder Group UOK",
     images: [
       {

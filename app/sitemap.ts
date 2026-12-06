@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.aws-uok.com";
+  const baseUrl = "https://aws-uok.com";
   const lastModified = new Date();
 
   return [
