@@ -16,6 +16,20 @@ export interface Event {
 
 export const events: Event[] = [
   {
+    id: 6,
+    title: "Containers 102: From Docker Image to Running Task",
+    date: "December 3, 2026",
+    time: "3:00 PM – 5:00 PM",
+    location: "A07 B01, University of Kelaniya",
+    description:
+      "A hands-on session exploring how to deploy and run containerized applications using Amazon ECS and AWS Fargate. Featuring guest speaker Mr. Nikila Fernando (DevOps Engineer at Sysco LABS), covering Docker images and containers, deploying workloads with ECS, serverless container execution with Fargate, and an interactive Q&A.",
+    image: "/containers-102-event.jpg",
+    category: "Technical Session",
+    status: "ended",
+    registrationLink: "#",
+    registrationLinkText: "Event Ended",
+  },
+  {
     id: 5,
     title: "CloudPrep 101: AWS Certification Readiness",
     date: "November 28, 2026",
