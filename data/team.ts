@@ -157,7 +157,7 @@ export const teamMembers: TeamMember[] = [
     links: {
       linkedin: "https://www.linkedin.com/in/isharakashohan/",
       github: "https://github.com/shohan-001",
-      builderProfile: "https://builder.aws.com/community/@isharakashohan",
+      builderProfile: "https://builder.aws.com/community/@isharaka",
     },
   },
   {
